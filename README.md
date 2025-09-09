@@ -1,0 +1,2 @@
+# SKYTEC-
+a trading app
